@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.DS_Store
+*.json
+*.csv
+*.pdf
+*.docx
+*.doc
+*.zip
+*.m4a
+*.mp3
+private/
+exports/
